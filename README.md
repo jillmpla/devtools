@@ -112,6 +112,7 @@ Essential tools for protecting your web apps, securing infrastructure, and ensur
 
 #### Code & DevSecOps
 - [Aikido Security](https://www.aikido.dev/) – Code-to-cloud vulnerability scanning and developer-centric security tools.
+- [Molosk](https://molosk.com) - Dependency reputation score (0-100), 3D dependency map, local scanner (84 rules, code stays local), GitHub PR check, and MCP integration. Proprietary/freemium with a free account..
 
 #### Threat Detection & Monitoring
 - [Teramind](https://www.teramind.co/) – Insider threat detection, user behavior analytics, and monitoring.
